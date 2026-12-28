@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="545" viewBox="0 0 900 545" role="img" aria-label="Keyboard diagram: hold Caps Lock and each key gives a programming symbol">
+<defs>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f3f7"/></linearGradient>
+<linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfdff"/><stop offset="1" stop-color="#e7eaf0"/></linearGradient>
+</defs>
+<rect width="900" height="545" rx="18" fill="url(#card)" stroke="#dfe3ea"/>
+<text x="30" y="52" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="26" font-weight="700" fill="#111827">Hold Caps Lock, then press a key</text>
+<text x="30" y="78" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="15" fill="#5b6472">The big symbol is what you get. The small letter is the normal key.</text>
+<text x="30" y="99" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="15" fill="#5b6472">Release Caps Lock and the keyboard is normal again.</text>
+<rect x="30" y="116" width="58" height="26" rx="6" fill="#2f6fed"/>
+<text x="59.0" y="134" text-anchor="middle" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Caps</text>
+<text x="98" y="134" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" fill="#5b6472">held down = symbol layer</text>
+<rect x="280" y="116" width="58" height="26" rx="6" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="309.0" y="134" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="13" fill="#98a1b0">A</text>
+<text x="329.0" y="126" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="11" fill="#2f6fed">!</text>
+<text x="348" y="134" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" fill="#5b6472">letter key with a symbol</text>
+<rect x="30" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="59.0" y="209" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">`</text>
+<rect x="94" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="102" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">1</text>
+<text x="123.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">!</text>
+<rect x="158" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="166" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">2</text>
+<text x="187.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">@</text>
+<rect x="222" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="230" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">3</text>
+<text x="251.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">#</text>
+<rect x="286" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="294" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">4</text>
+<text x="315.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">$</text>
+<rect x="350" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="358" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">5</text>
+<text x="379.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">%</text>
+<rect x="414" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="422" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">6</text>
+<text x="443.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">^</text>
+<rect x="478" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="486" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">7</text>
+<text x="507.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">&amp;</text>
+<rect x="542" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="550" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">8</text>
+<text x="571.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">*</text>
+<rect x="606" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="614" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">9</text>
+<text x="635.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">(</text>
+<rect x="670" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="678" y="189" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">0</text>
+<text x="699.0" y="213" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">)</text>
+<rect x="734" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="763.0" y="209" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">-</text>
+<rect x="798" y="172" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="827.0" y="209" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">=</text>
+<rect x="30" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="38" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">Q</text>
+<text x="59.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">@</text>
+<rect x="94" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="102" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">W</text>
+<text x="123.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">#</text>
+<rect x="158" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="166" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">E</text>
+<text x="187.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">(</text>
+<rect x="222" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="230" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">R</text>
+<text x="251.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">*</text>
+<rect x="286" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="294" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">T</text>
+<text x="315.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">&amp;</text>
+<rect x="350" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="358" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">Y</text>
+<text x="379.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">|</text>
+<rect x="414" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="422" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">U</text>
+<text x="443.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">=</text>
+<rect x="478" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="486" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">I</text>
+<text x="507.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">+</text>
+<rect x="542" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="550" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">O</text>
+<text x="571.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">}</text>
+<rect x="606" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="614" y="253" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">P</text>
+<text x="635.0" y="277" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">\</text>
+<rect x="670" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="699.0" y="273" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">[</text>
+<rect x="734" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="763.0" y="273" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">]</text>
+<rect x="798" y="236" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="827.0" y="273" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">\</text>
+<rect x="30" y="300" width="87.0" height="58" rx="10" fill="#2f6fed"/>
+<text x="73.5" y="326" text-anchor="middle" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Caps Lock</text>
+<text x="73.5" y="343" text-anchor="middle" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="11" fill="#cfe0ff">hold</text>
+<rect x="123.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="131.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">A</text>
+<text x="152.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">!</text>
+<rect x="187.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="195.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">S</text>
+<text x="216.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">$</text>
+<rect x="251.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="259.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">D</text>
+<text x="280.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">%</text>
+<rect x="315.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="323.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">F</text>
+<text x="344.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">)</text>
+<rect x="379.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="387.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">G</text>
+<text x="408.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">'</text>
+<rect x="443.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="451.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">H</text>
+<text x="472.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">:</text>
+<rect x="507.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="515.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">J</text>
+<text x="536.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">-</text>
+<rect x="571.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="579.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">K</text>
+<text x="600.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">[</text>
+<rect x="635.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="643.0" y="317" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">L</text>
+<text x="664.0" y="341" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">;</text>
+<rect x="699.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="728.0" y="337" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">;</text>
+<rect x="763.0" y="300" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="792.0" y="337" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">'</text>
+<rect x="30" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="38" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">Z</text>
+<text x="59.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">~</text>
+<rect x="94" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="102" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">X</text>
+<text x="123.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">^</text>
+<rect x="158" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="166" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">C</text>
+<text x="187.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">_</text>
+<rect x="222" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="230" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">V</text>
+<text x="251.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">{</text>
+<rect x="286" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="294" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">B</text>
+<text x="315.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">?</text>
+<rect x="350" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="358" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">N</text>
+<text x="379.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">"</text>
+<rect x="414" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="422" y="381" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="12" fill="#98a1b0">M</text>
+<text x="443.0" y="405" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="26" font-weight="700" fill="#2f6fed">]</text>
+<rect x="478" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="507.0" y="401" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">,</text>
+<rect x="542" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="571.0" y="401" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">.</text>
+<rect x="606" y="364" width="58" height="58" rx="9" fill="url(#key)" stroke="#ccd2dd"/>
+<text x="635.0" y="401" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="22" fill="#8b94a3">/</text>
+<text x="30" y="462" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="15" font-weight="700" fill="#111827">The gesture</text>
+<circle cx="43" cy="489" r="13" fill="#e8efff"/>
+<text x="43" y="494" text-anchor="middle" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" fill="#2f6fed">1</text>
+<text x="64" y="484" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" fill="#5b6472">Press and hold</text>
+<text x="64" y="502" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" fill="#111827">Caps Lock</text>
+<circle cx="233" cy="489" r="13" fill="#e8efff"/>
+<text x="233" y="494" text-anchor="middle" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" fill="#2f6fed">2</text>
+<text x="254" y="484" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" fill="#5b6472">Press</text>
+<text x="254" y="502" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" fill="#111827">E</text>
+<circle cx="423" cy="489" r="13" fill="#e8efff"/>
+<text x="423" y="494" text-anchor="middle" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" fill="#2f6fed">3</text>
+<text x="444" y="484" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" fill="#5b6472">Release</text>
+<text x="444" y="502" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" fill="#111827">Caps Lock</text>
+<rect x="610" y="470" width="150" height="38" rx="9" fill="#f4f6fa" stroke="#ccd2dd"/>
+<text x="624" y="495" font-family="'Inter','DejaVu Sans',Arial,sans-serif" font-size="12" fill="#5b6472">you get</text>
+<text x="725" y="497" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono','DejaVu Sans',monospace" font-size="24" font-weight="700" fill="#2f6fed">(</text>
+</svg>

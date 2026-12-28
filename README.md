@@ -7,6 +7,18 @@ Caps Lock stops being a toggle. Hold it and the letter keys type programming
 symbols. Release it and the keyboard is normal again. No sticky mode, no double
 press, and no Shift for brackets, braces or quotes.
 
+![Keyboard diagram: hold Caps Lock, then press a key](assets/keyboard.svg)
+
+## The gesture
+
+| Step | Do this | Result |
+|------|---------|--------|
+| 1 | Press **Caps Lock** and keep it down | The symbol layer is on. Nothing is typed. |
+| 2 | Press a key, for example **E** | You get `(` |
+| 3 | Release **Caps Lock** | The layer is off. The next key is normal. |
+
+A short tap of Caps Lock does nothing. It does not turn on Caps Lock.
+
 ## Why
 
 - Reaching `(` `)` `{` `}` `[` `]` needs Shift plus a number row or right-hand
